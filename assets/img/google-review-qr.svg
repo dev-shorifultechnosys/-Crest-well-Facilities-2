@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" role="img" aria-labelledby="title desc">
+<title>Google review QR code placeholder</title>
+<desc>Retina-ready placeholder QR code area for Google review link.</desc>
+<rect width="360" height="360" rx="32" fill="#fff"/>
+<rect x="25" y="25" width="310" height="310" rx="22" fill="#f4f9ff" stroke="#d7eafd" stroke-width="4"/>
+<g fill="#001b4d">
+<rect x="52" y="52" width="74" height="74" rx="6"/><rect x="234" y="52" width="74" height="74" rx="6"/><rect x="52" y="234" width="74" height="74" rx="6"/>
+</g>
+<g fill="#fff"><rect x="69" y="69" width="40" height="40" rx="4"/><rect x="251" y="69" width="40" height="40" rx="4"/><rect x="69" y="251" width="40" height="40" rx="4"/></g>
+<g fill="#0074c8">
+<rect x="150" y="54" width="17" height="17"/><rect x="185" y="54" width="17" height="17"/><rect x="151" y="90" width="52" height="18"/><rect x="151" y="130" width="17" height="17"/><rect x="185" y="130" width="17" height="17"/><rect x="222" y="149" width="17" height="17"/><rect x="257" y="149" width="52" height="17"/>
+<rect x="149" y="184" width="17" height="17"/><rect x="184" y="184" width="17" height="17"/><rect x="219" y="184" width="17" height="17"/><rect x="254" y="184" width="55" height="17"/>
+<rect x="149" y="219" width="52" height="17"/><rect x="219" y="219" width="17" height="17"/><rect x="254" y="219" width="17" height="17"/>
+<rect x="149" y="254" width="17" height="55"/><rect x="184" y="254" width="17" height="17"/><rect x="219" y="254" width="90" height="17"/><rect x="219" y="290" width="17" height="17"/><rect x="254" y="290" width="55" height="17"/>
+</g>
+<text x="180" y="337" text-anchor="middle" font-family="Inter, Arial" font-size="14" font-weight="700" fill="#001b4d">REPLACE WITH GOOGLE REVIEW LINK</text>
+</svg>
